@@ -1,0 +1,41 @@
+name: Generate Snake
+
+on:
+  push:
+    branches:
+      - main
+    paths-ignore:
+      - 'profile-3d-contrib/**'
+      - 'metrics/**'
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: generate-snake
+  cancel-in-progress: true
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Generate snake SVG
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: notyoursbaby
+          outputs: |
+            dist/github-contribution-grid-snake.svg?color_snake=%237c3aed&color_dots=%23ebedf0,%23ddd6fe,%23c4b5fd,%23a78bfa,%237c3aed
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=%23ff79c6&color_dots=%23282a36,%2344475a,%236272a4,%238be9fd,%2350fa7b
+
+      - name: Push to output branch
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: dist
+          publish_branch: output
+          force_orphan: true
