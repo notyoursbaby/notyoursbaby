@@ -16,8 +16,7 @@
   &nbsp;
   <a href="https://arpit-gaba-portfolio.vercel.app/work"><img src="https://img.shields.io/badge/Portfolio%20Case%20Studies-7c3aed?style=flat-square" alt="Portfolio Case Studies" /></a>
   &nbsp;
-  <img src="https://img.shields.io/badge/LeetCode%20Rating-~1620-f59e0b?style=flat-square&amp;logo=leetcode&amp;logoColor=black" alt="LeetCode contest rating ~1620" />
-  <!-- Add LeetCode profile badge here once handle is confirmed -->
+  <a href="https://leetcode.com/u/gabaarpit722/"><img src="https://img.shields.io/badge/LeetCode-~1620-f59e0b?style=flat-square&amp;logo=leetcode&amp;logoColor=black" alt="LeetCode contest rating ~1620" /></a>
 </p>
 
 ## At a Glance
