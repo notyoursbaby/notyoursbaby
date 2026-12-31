@@ -25,7 +25,7 @@
   <tr>
     <td width="50%" valign="top">
       <b>What I do now</b><br /><br />
-      <b>Software Engineer</b> at <a href="https://lexailabs.com/">Lex AI Technologies</a> (<code>Jun 2026 – Present</code>), working across <b>PROF</b>, <b>AERO</b> and <b>CodeContext</b>.<br /><br />
+      <b>Software Engineer</b> at <a href="https://lexailabs.com/">Lex AI Labs</a> (<code>Jun 2026 – Present</code>), working across <b>PROF</b>, <b>AERO</b> and <b>CodeContext</b>.<br /><br />
       Previously SWE Intern at <b>Celebal Technologies</b> (<code>May – Jul 2025</code>), shipping <b>8+ React apps</b>.
     </td>
     <td width="50%" valign="top">
